@@ -27,6 +27,7 @@
 *   `ejercicio_figuras2.py`:Solución al ejercicio propuesto 8.3
 *  `ejercicio_gestion_de_contenido.py`:Solución al ejercicio propuesto 8.4
 *   `ejercicio_cuadros_de_dialogo.py`:Solución al ejercicio propuesto 8.5
+*   *   `ejercicio_final.py`:Solución al ejercicio final
 
 
 
