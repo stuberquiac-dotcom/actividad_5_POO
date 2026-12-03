@@ -13,6 +13,11 @@
 * `ejercicio3.py`: Solución al ejercicio propuesto 12 
 * `ejercicio4.py`: Solución al ejercicio propuesto 14 
 * `ejercicio5.py`: Solución al ejercicio propuesto 17
+* `ejercicio_6_4.py`: Solución al ejercicio propuesto 6.4
+* `ejercicio_6_5.py`: Solución al ejercicio propuesto 6.5
+* `ejercicio_6_6.py`: Solución al ejercicio propuesto 6.6
+* `ejercicio_6_7.py`: Solución al ejercicio propuesto 6.7
+* `ejercicio_6_8.py`: Solución al ejercicio propuesto 6.8
 * `ejercicio_persona.py`: Solución al ejercicio propuesto 63
 * `ejercicio_planeta.py`:Solución al ejercicio propuesto 66
 * `ejercicio_auto.py`: Solución al ejercicio propuesto 66
